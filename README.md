@@ -29,3 +29,5 @@ Forest at 1,500 m to escape; get caught and it's dinner time.
 ## License
 
 MIT. See `LICENSE`.
+
+> Built with Muse in a single session; screenshots are real renders of the running game.
